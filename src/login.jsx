@@ -12,7 +12,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-import "./Login.css";
+import "./login.css";
 
 function Login({ onLogin }) {
   const [username, setUsername] = useState("");
