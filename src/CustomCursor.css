@@ -1,0 +1,21 @@
+.custom-cursor {
+  position: fixed;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #6366f1;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.15);
+  box-shadow: 0 0 10px #6366f1, 0 0 25px rgba(99, 102, 241, 0.7);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 999999;
+  transition: width 0.25s ease, height 0.25s ease, background 0.25s ease;
+}
+
+.custom-cursor.hover {
+  width: 55px;
+  height: 55px;
+  background: rgba(99, 102, 241, 0.20);
+  border-color: #818cf8;
+  box-shadow: 0 0 20px #6366f1, 0 0 40px rgba(99, 102, 241, 0.7);
+}
